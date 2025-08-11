@@ -1,0 +1,6 @@
+@ApiKeyTest_HostAddress = http://localhost:5249
+
+GET {{ApiKeyTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
